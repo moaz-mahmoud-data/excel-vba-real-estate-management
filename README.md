@@ -6,6 +6,10 @@
 ![VBA](https://img.shields.io/badge/Visual_Basic_for_Applications-512BD4?style=for-the-badge)
 ![Data Analytics](https://img.shields.io/badge/Data_Analytics-0969DA?style=for-the-badge)
 
+<img src="./visuals/dashboard-concept.svg" alt="Illustrative Excel VBA real estate dashboard, showing fictional buyer, listing, deal and rental counts, listing statuses and financial KPIs." width="100%">
+
+> **Portfolio illustration:** This is a reconstructed concept of the documented workbook features, translated into English and populated with entirely synthetic data. It is not a screenshot of the original client workbook.
+
 ## Business challenge
 
 Real estate teams often rely on disconnected spreadsheets to manage buyers, property listings, closed deals and rentals. This makes data entry, follow-up and performance reporting difficult.
@@ -22,7 +26,11 @@ An Arabic-language Excel-based management system combining structured data, VBA-
 | Rentals | Maintain rental requests and records |
 | Dashboard | Monitor activity, listing value, deal value and commissions |
 
-## Data workflow
+## VBA data-entry workflow
+
+<img src="./visuals/vba-workflow-concept.svg" alt="Illustrative VBA buyer entry form with synthetic records, followed by validation, structured Excel Tables and formula-driven KPI charts." width="100%">
+
+*Conceptual visual based on documented functions, with fictional inputs. The actual operating interface is in Arabic.*
 
 ```mermaid
 flowchart LR
@@ -46,8 +54,8 @@ Excel workbook design, relational-style data organization, VBA automation, data 
 
 ## Verification and confidentiality
 
-This public repository is a **documentation-only portfolio case study**. The original client workbook, identity, confidential information and proprietary code are intentionally excluded. Workbook structure, embedded VBA and button links were inspected; live macro execution and the later standalone reporting page have not been independently verified here. No unmeasured productivity improvements are claimed.
+This public repository is a **documentation-only portfolio case study** with original illustrative visuals. The original client workbook, identity, confidential information and proprietary code are intentionally excluded. Workbook structure, embedded VBA and button links were inspected; live macro execution and the later standalone reporting page have not been independently verified here. No unmeasured productivity improvements are claimed.
 
-A sanitized demonstration workbook and screenshots can be added after permission and testing.
+All numbers in the illustrations are synthetic examples, not actual business performance. A sanitized demonstration workbook and actual screenshots can be added after permission and testing.
 
 **Author:** [Moaz Mahmoud Hammad](https://github.com/moaz-mahmoud-data) | [LinkedIn](https://www.linkedin.com/in/moaz-mahmoud-data)
