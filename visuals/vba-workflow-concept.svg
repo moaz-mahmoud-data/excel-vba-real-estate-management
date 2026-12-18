@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="510" viewBox="0 0 1000 510" role="img" aria-labelledby="t d">
+<title id="t">VBA data entry and management workflow concept</title><desc id="d">A synthetic buyer entry form illustrates the custom data entry approach. It leads to validation, structured Excel tables, and management KPIs. This is a conceptual translation, not a screenshot or a live workbook.</desc>
+<defs><linearGradient id="b" x2="1" y2="1"><stop stop-color="#071C29"/><stop offset="1" stop-color="#0D4246"/></linearGradient><marker id="arrow" markerWidth="7" markerHeight="7" refX="4" refY="3" orient="auto"><path d="M0 0L5 3L0 6Z" fill="#279D8C"/></marker></defs>
+<rect width="1000" height="510" rx="18" fill="url(#b)"/>
+<g font-family="Arial,Helvetica,sans-serif">
+<text x="26" y="30" font-size="12" letter-spacing="1.8" fill="#8EE2D8" font-weight="bold">MICROSOFT EXCEL  /  VISUAL BASIC FOR APPLICATIONS</text>
+<text x="26" y="66" font-size="29" font-weight="700" fill="#F3F9FA">How a record becomes a business insight</text>
+<text x="974" y="30" text-anchor="end" font-size="12" fill="#B7D8DE">ILLUSTRATIVE FORM · DEMO DATA</text>
+<g transform="translate(26 88)">
+ <rect width="456" height="381" rx="12" fill="#FFFFFF" stroke="#B4CDD5"/>
+ <rect width="456" height="62" rx="12" fill="#E3F4EF"/><rect y="43" width="456" height="19" fill="#E3F4EF"/>
+ <rect x="22" y="18" width="28" height="28" rx="6" fill="#16856F"/><path d="M30 32H42M36 26V38" stroke="#FFFFFF" stroke-width="2"/>
+ <text x="61" y="30" font-size="18" font-weight="bold" fill="#13493E">Add new buyer</text><text x="61" y="47" font-size="11" fill="#46746F">VBA UserForm concept · translated interface</text>
+ <g transform="translate(24 91)"><text font-size="12" font-weight="bold" fill="#415A67">Buyer name</text><rect y="9" width="198" height="34" rx="5" fill="#F7FAFB" stroke="#CFDDE3"/><text x="9" y="30" font-size="13" fill="#193948">Demo Buyer A</text></g><g transform="translate(234 91)"><text font-size="12" font-weight="bold" fill="#415A67">Contact date</text><rect y="9" width="198" height="34" rx="5" fill="#F7FAFB" stroke="#CFDDE3"/><text x="9" y="30" font-size="13" fill="#193948">19 Dec 2026</text></g><g transform="translate(24 157)"><text font-size="12" font-weight="bold" fill="#415A67">Contact source</text><rect y="9" width="198" height="34" rx="5" fill="#F7FAFB" stroke="#CFDDE3"/><text x="9" y="30" font-size="13" fill="#193948">Website</text></g><g transform="translate(234 157)"><text font-size="12" font-weight="bold" fill="#415A67">Preferred district</text><rect y="9" width="198" height="34" rx="5" fill="#F7FAFB" stroke="#CFDDE3"/><text x="9" y="30" font-size="13" fill="#193948">Demo district</text></g><g transform="translate(24 223)"><text font-size="12" font-weight="bold" fill="#415A67">Property type</text><rect y="9" width="198" height="34" rx="5" fill="#F7FAFB" stroke="#CFDDE3"/><text x="9" y="30" font-size="13" fill="#193948">Apartment</text></g><g transform="translate(234 223)"><text font-size="12" font-weight="bold" fill="#415A67">Budget (CU)</text><rect y="9" width="198" height="34" rx="5" fill="#F7FAFB" stroke="#CFDDE3"/><text x="9" y="30" font-size="13" fill="#193948">450,000</text></g><g transform="translate(24 289)"><text font-size="12" font-weight="bold" fill="#415A67">Buyer stage</text><rect y="9" width="198" height="34" rx="5" fill="#F7FAFB" stroke="#CFDDE3"/><text x="9" y="30" font-size="13" fill="#193948">Follow-up</text></g><g transform="translate(234 289)"><text font-size="12" font-weight="bold" fill="#415A67">Next follow-up</text><rect y="9" width="198" height="34" rx="5" fill="#F7FAFB" stroke="#CFDDE3"/><text x="9" y="30" font-size="13" fill="#193948">24 Dec 2026</text></g>
+ <rect x="24" y="350" width="104" height="28" rx="5" fill="#EDF3F5" stroke="#CFDDE3"/><text x="76" y="368" text-anchor="middle" font-size="13" fill="#385461">Clear</text>
+ <rect x="282" y="344" width="150" height="33" rx="6" fill="#13866F"/><text x="357" y="365" text-anchor="middle" font-size="13" font-weight="bold" fill="#FFFFFF">Save record</text>
+</g>
+<g transform="translate(516 96)">
+ <rect width="458" height="100" rx="11" fill="#163746" stroke="#3C6670"/>
+ <circle cx="33" cy="35" r="19" fill="#16685F"/><path d="M23 35L30 42L44 28" stroke="#A2F5E4" fill="none" stroke-width="2.5" stroke-linecap="round"/>
+ <text x="64" y="30" fill="#F3F9FA" font-size="19" font-weight="700">01 · Data entry &amp; validation</text>
+ <text x="64" y="55" fill="#BBD9DF" font-size="13.5">Form captures buyer requirements and follow-up.</text>
+ <text x="64" y="77" fill="#BBD9DF" font-size="13.5">Structured fields support consistent records.</text>
+</g>
+<path d="M745 196V221" stroke="#279D8C" stroke-width="3" marker-end="url(#arrow)"/>
+<circle cx="745" cy="196" r="4" fill="#9AFAE6"><animate attributeName="cy" values="196;221;221" keyTimes="0;.5;1" dur="2.8s" repeatCount="indefinite"/></circle>
+<g transform="translate(516 230)">
+ <rect width="458" height="103" rx="11" fill="#163746" stroke="#3C6670"/>
+ <g transform="translate(16 18)"><rect width="38" height="34" rx="6" fill="#16685F"/><path d="M8 8H30V27H8ZM8 14H30M8 20H30M19 8V27" stroke="#A2F5E4" fill="none" stroke-width="1.6"/></g>
+ <text x="64" y="31" fill="#F3F9FA" font-size="19" font-weight="700">02 · Structured Excel Tables</text>
+ <text x="64" y="55" fill="#BBD9DF" font-size="13.5">Buyers · Property listings · Closed deals · Rentals</text>
+ <text x="64" y="79" fill="#BBD9DF" font-size="13.5">Organized business records support reporting.</text>
+</g>
+<path d="M745 333V358" stroke="#279D8C" stroke-width="3" marker-end="url(#arrow)"/>
+<circle cx="745" cy="333" r="4" fill="#9AFAE6"><animate attributeName="cy" values="333;358;358" keyTimes="0;.5;1" dur="2.8s" begin=".5s" repeatCount="indefinite"/></circle>
+<g transform="translate(516 367)">
+ <rect width="458" height="100" rx="11" fill="#163746" stroke="#3C6670"/>
+ <g transform="translate(16 18)"><rect width="38" height="34" rx="6" fill="#16685F"/><rect x="9" y="19" width="5" height="9" fill="#A2F5E4"/><rect x="17" y="13" width="5" height="15" fill="#A2F5E4"/><rect x="25" y="7" width="5" height="21" fill="#A2F5E4"/></g>
+ <text x="64" y="31" fill="#F3F9FA" font-size="19" font-weight="700">03 · Management KPIs</text>
+ <text x="64" y="55" fill="#BBD9DF" font-size="13.5">Formula-driven summaries and charts.</text>
+ <text x="64" y="77" fill="#BBD9DF" font-size="13.5">Monitor activity, financial values and commissions.</text>
+</g>
+<text x="26" y="493" fill="#B5D7D9" font-size="12">Conceptual demonstration only · No client records or actual workbook screenshot · Macro execution not independently tested</text>
+</g></svg>
